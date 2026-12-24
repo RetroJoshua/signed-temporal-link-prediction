@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and the original data source described in data/README.md."
+title: "Temporal Tie Formation in Signed Web-of-Trust Networks: Recency, Memory and Candidate Selection"
+type: software
+authors:
+  - name: "Leela Krishna Sanaboina"
+  - name: "Swathi K"
+  - name: "Jhashuva Udayagiri"
+  - name: "Asha GR"
+keywords:
+  - temporal link prediction
+  - graph neural networks
+  - signed networks
+  - web of trust
