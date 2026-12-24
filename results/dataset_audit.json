@@ -1,0 +1,32 @@
+[
+  {
+    "network": "bitcoinotc",
+    "events": 35592,
+    "nodes": 5881,
+    "directed_pairs": 35592,
+    "negative_ratings": 3563,
+    "integer_timestamps": 35427,
+    "train": 24914,
+    "validation": 5339,
+    "test": 5339,
+    "tie_at_train_cut": false,
+    "tie_at_validation_cut": false,
+    "csv_sha256": "76bd9d8f1d3ff9a1813d9fc8e6902a0ee4d0a2f8c1003842dbc9ec79149ab60c",
+    "gzip_sha256": "f720dba83ba2d3846327f677f8c8719b65388fca7e4a778c9f74dfb867819bc0"
+  },
+  {
+    "network": "bitcoinalpha",
+    "events": 24186,
+    "nodes": 3783,
+    "directed_pairs": 24186,
+    "negative_ratings": 1536,
+    "integer_timestamps": 1647,
+    "train": 16930,
+    "validation": 3628,
+    "test": 3628,
+    "tie_at_train_cut": true,
+    "tie_at_validation_cut": true,
+    "csv_sha256": "1b2a970f327d0ceba0c57bd5919670257cbe4cc0704e2ddac09abc4b08e2ca4d",
+    "gzip_sha256": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76"
+  }
+]
