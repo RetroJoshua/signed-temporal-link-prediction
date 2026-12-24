@@ -1,0 +1,18 @@
+{
+  "bitcoinotc": {
+    "filename": "soc-sign-bitcoinotc.csv.gz",
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz",
+    "source": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.html",
+    "csv_sha256": "76bd9d8f1d3ff9a1813d9fc8e6902a0ee4d0a2f8c1003842dbc9ec79149ab60c",
+    "experiment_gzip_sha256": "f720dba83ba2d3846327f677f8c8719b65388fca7e4a778c9f74dfb867819bc0",
+    "events": 35592
+  },
+  "bitcoinalpha": {
+    "filename": "soc-sign-bitcoinalpha.csv.gz",
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinalpha.csv.gz",
+    "source": "https://snap.stanford.edu/data/soc-sign-bitcoinalpha.html",
+    "csv_sha256": "1b2a970f327d0ceba0c57bd5919670257cbe4cc0704e2ddac09abc4b08e2ca4d",
+    "experiment_gzip_sha256": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76",
+    "events": 24186
+  }
+}
