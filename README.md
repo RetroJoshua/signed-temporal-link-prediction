@@ -80,4 +80,4 @@ The files under `src/` retain the original experiment filenames and bytes so the
 
 ## Attribution
 
-The study authors are Leela Krishna Sanaboina, Swathi K, Jhashuva Udayagiri and Asha GR. See [CITATION.cff](CITATION.cff) for manuscript metadata. Please acknowledge the [original data sources](data/README.md) when using these networks.
+The study authors are Leela Krishna Sanaboina, Swathi K, Jhashuva Udayagiri and Asha GR, Rakesh Kumar Godi, Tapas Guha. See [CITATION.cff](CITATION.cff) for manuscript metadata. Please acknowledge the [original data sources](data/README.md) when using these networks.
